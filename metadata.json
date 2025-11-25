@@ -1,0 +1,5 @@
+{
+  "name": "TeleSender Pro",
+  "description": "A tool to bulk send messages and images to a list of Telegram users via a bot.",
+  "requestFramePermissions": []
+}
